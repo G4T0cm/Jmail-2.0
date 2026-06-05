@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MailMarco - Bandeja de Entrada</title>
+    <link rel="stylesheet" href="src/styles.css">
+    <link rel="shortcut icon" href="img/fav.png" type="image/png">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Barra Lateral -->
+        <aside class="sidebar">
+            <div class="user-info">
+                <img src="img/logo.png" alt="Logo" class="sidebar-logo">
+                <span id="userDisplayEmail">Cargando...</span>
+            </div>
+            
+            <button id="btnNewMail" class="btn-compose">
+                <img src="img/write.png" alt="Redactar"> Redactar
+            </button>
+
+            <nav class="nav-menu">
+                <button id="navInbox" class="active"><img src="img/mail.png"> Bandeja de Entrada</button>
+                <button id="navSent"><img src="img/send.png"> Enviados</button>
+                <button id="logoutBtn" class="btn-logout"><img src="img/logout.png"> Cerrar Sesión</button>
+            </nav>
+        </aside>
+
+        <!-- Contenedor Principal -->
+        <main class="main-content">
+            <!-- Modal para Redactar Correo (Oculto por defecto) -->
+            <section id="composeModal" class="modal hidden">
+                <div class="modal-content">
+                    <h3>Nuevo Mensaje</h3>
+                    <form id="sendMailForm">
+                        <input type="email" id="mailTo" placeholder="Para: usuario@mailmarco.com" required>
+                        <input type="text" id="mailSubject" placeholder="Asunto" required>
+                        <textarea id="mailMessage" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        <div class="modal-actions">
+                            <button type="button" id="btnCancelCompose" class="btn-secondary">Cancelar</button>
+                            <button type="submit" class="btn-primary">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Lista de correos -->
+            <section class="mail-box">
+                <h2 id="boxTitle">Bandeja de Entrada</h2>
+                <div id="mailListContainer" class="mail-list">
+                    <!-- Los correos de Firestore se inyectarán aquí mediante JS -->
+                    <p class="loading-text">Cargando tus mensajes...</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="src/firebase-app.js"></script>
+</body>
+</html>
