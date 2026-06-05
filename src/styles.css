@@ -1,0 +1,228 @@
+* {font-family:arial}
+
+body {
+	background-color: #e5e5f7;
+	background-image:  repeating-linear-gradient(45deg, #cccfff 25%, transparent 25%, transparent 75%, #cccfff 75%, #cccfff), repeating-linear-gradient(45deg, #cccfff 25%, #e5e5f7 25%, #e5e5f7 75%, #cccfff 75%, #cccfff);
+	background-position: 0 0, 34px 34px;
+	background-size: 68px 68px;
+}
+
+#wrap {
+	width:30%;
+	margin:20vh auto;
+}
+
+#wrap h1 {align-self:center;}
+
+#wrap form * + *{margin-top:1vh;}
+
+#wrap a{
+	color:navy;
+	text-decoration:none;
+	font-weight:bolder;
+	align-self:center;
+}
+
+#regist , #login {
+	display:flex;
+	flex-flow: row wrap;
+	padding:1em;
+	justify-content: center;
+	
+	background-color: #e5e5f7;
+	background-size: 28px 49px;
+	background-position: 0 0, 0 0, 14px 25px, 14px 25px, 0 0, 14px 25px;
+	
+}
+
+#regist {	
+	border:10px outset firebrick;
+	background-image:  linear-gradient(30deg, #00FA9A 12%, transparent 12.5%, transparent 87%, #00FA9A 87.5%, #00FA9A), linear-gradient(150deg, #00FA9A 12%, transparent 12.5%, transparent 87%, #00FA9A 87.5%, #00FA9A), linear-gradient(30deg, #00FA9A 12%, transparent 12.5%, transparent 87%, #00FA9A 87.5%, #00FA9A), linear-gradient(150deg, #00FA9A 12%, transparent 12.5%, transparent 87%, #00FA9A 87.5%, #00FA9A), linear-gradient(60deg, #00FA9A77 25%, transparent 25.5%, transparent 75%, #00FA9A77 75%, #00FA9A77), linear-gradient(60deg, #00FA9A77 25%, transparent 25.5%, transparent 75%, #00FA9A77 75%, #00FA9A77);	
+}
+
+form > img {max-width:70%}
+
+#regist > #usr , #regist > #srv {width:45%}
+
+#regist > #usr {text-align: right;}
+
+#regist > #srv {
+	background-color: rgba(59, 59, 59, 0.3);
+    color: rgb(84, 84, 84);
+}
+
+form > #pas , form > #mail {width:90%;}
+
+#regist > button , #login > button  {margin-right: 5vw}
+
+#login {
+	border:10px outset teal;
+	background-image:  linear-gradient(30deg, #FFC0CB 12%, transparent 12.5%, transparent 87%, #FFC0CB 87.5%, #FFC0CB), linear-gradient(150deg, #FFC0CB 12%, transparent 12.5%, transparent 87%, #FFC0CB 87.5%, #FFC0CB), linear-gradient(30deg, #FFC0CB 12%, transparent 12.5%, transparent 87%, #FFC0CB 87.5%, #FFC0CB), linear-gradient(150deg, #FFC0CB 12%, transparent 12.5%, transparent 87%, #FFC0CB 87.5%, #FFC0CB), linear-gradient(60deg, #FFC0CB77 25%, transparent 25.5%, transparent 75%, #FFC0CB77 75%, #FFC0CB77), linear-gradient(60deg, #FFC0CB77 25%, transparent 25.5%, transparent 75%, #FFC0CB77 75%, #FFC0CB77);
+}
+
+
+header {
+	display: flex;
+	justify-content: space-around;
+	align-items:center;
+	padding-top:1em;
+	padding-bottom:1em;
+}
+
+#user {
+	text-decoration: underline;
+	font-size: 1.5em;
+}
+
+.ico {height:3vh}
+
+.icoBig {height:6vh}
+
+.logo {height:9vh}
+
+.logo, .ico, .icoBig {align-self:center}
+
+header,nav,#bandeja,#escribir {background-color:floralwhite;}
+
+header,nav,#bandeja {
+	max-width: 75%;
+	margin: 0 auto 1vh auto;
+}
+
+header a img {
+	border-bottom: solid 1vh mediumseagreen;
+	border-right: solid 1vh blueviolet;	
+	border-left: solid 1vh blueviolet;
+	border-top: solid 1vh mediumseagreen;
+	border-radius: 25%;
+	padding:.5em;
+	background-color: #e4e4e4;
+}
+
+nav {
+	display:flex;
+	flex-flow: column;
+	padding:1vh 0;
+}
+
+nav form {
+	display:flex;
+	justify-content:center;
+}
+
+nav span {
+	align-self:center;
+	margin-top:1vh;
+	font-weight:bolder;
+}
+
+#bandeja {
+	display: flex;
+	flex-flow: column;
+	padding-bottom:1vh;
+}
+
+#bandeja > p {align-self:center}
+
+.mail{
+	background-color:white;
+	padding: 2vh;
+	margin:1vh 1vh 0 1vh;
+	border: 1px double gray;
+}
+
+.butt , .leer , .info , .mail > form {
+	display: flex;
+	flex-flow: row;
+}
+
+
+.leer > img {margin-right: 1vh;}
+
+#guide, .mail > form {justify-content: space-around;}
+
+.leer , .butt {justify-content: center;}
+
+.info {
+	justify-content: space-between;
+	min-width: 50%; 
+}
+
+.info > * {align-self:center}
+
+.who {font-style:italic}
+
+.sub {
+	font-weight:bold;
+	margin-left:1em;
+	}
+
+.sms {
+	width:80%;
+	line-height: 40px;
+	margin:0 auto;
+	margin-top:1em;
+	padding:1em;
+	border:1px solid gray;
+	background-color: #fffcfb;
+	background-size: 40px 20px;
+	background-image:  repeating-linear-gradient(0deg, #9ea3ff, #9ea3ff 1.2000000000000002px, #fffcfb 1.2000000000000002px, #fffcfb);
+}
+
+#escribir > form {
+	display: grid;
+	grid-template-columns: .3fr repeat(2, 1fr) .3fr repeat(2, 1fr) .3fr;
+	grid-template-rows: .3fr repeat(5, 1fr) .3fr;
+	grid-row-gap: 1vh;
+	grid-column-gap: 1vh;
+}
+
+#escCerr {grid-area:1/7/2/8}
+#lab_des {grid-area:2/1/3/4}
+#escribir_des {grid-area:2/4/3/8}
+#lab_asu {grid-area:3/1/4/4}
+#escribir_asu {grid-area:3/4/4/8}
+#message {grid-area:4/1/7/8}
+#escEnv {grid-area:7/4/8/5}
+#escDel {grid-area:7/7/8/8}
+
+#escribir label {
+	text-align:right;
+	align-self:center;
+}
+
+#escribir textarea {resize: none}
+
+footer {
+	position: sticky;
+	display:flex;
+	justify-content:center;
+	bottom: 0;
+}
+
+footer > img {
+	align-self:center;
+	padding:.3vw;
+	margin:1vh;
+	border-bottom: solid 1vh mediumseagreen;
+	border-right: solid 1vh blueviolet;
+	border-left: solid 1vh blueviolet;
+	border-top: solid 1vh mediumseagreen;
+	background-color: #e4e4e4;
+	border-radius: 25%;
+	padding:.5em;
+}
+
+@media screen and (max-width: 1060px) {
+	
+	#wrap {width:45%;}
+
+	.info {flex-flow:column}
+
+	#bandeja,nav,header {max-width:100%;}
+	
+	#bandeja {padding:1em}
+	
+	.mail > form {justify-content: space-between;}
+
+}
